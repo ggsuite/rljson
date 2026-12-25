@@ -252,10 +252,9 @@ packages:
   gg_json_hash:
     dependency: "direct main"
     description:
-      name: gg_json_hash
-      sha256: "17b85720329f5b96460679ece3ec98cc06eff66d13ec99f783471bd5bd369015"
-      url: "https://pub.dev"
-    source: hosted
+      path: "../gg_json_hash"
+      relative: true
+    source: path
     version: "5.3.0"
   gg_log:
     dependency: transitive

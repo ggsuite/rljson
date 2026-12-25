@@ -7,6 +7,7 @@
 - Upgrade the DNA
 - Upgrade the SDK, the dependencies and the DNA
 - Upgrade the SDK and the DNA and run migrate_doc_structure.dart
+- Use a placeholder name in the launch configuration
 
 ## 3.2.0 - 2026-09-02
 
