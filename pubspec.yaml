@@ -1,13 +1,13 @@
 name: rljson
 description: Define and manage relational data structures in JSON with ease
-version: 3.2.0
+version: 3.2.1
 repository: https://github.com/inlavigo/rljson.git
 
 environment:
   sdk: ">=3.14.0 <4.0.0"
 
 dependencies:
-  gg_json_hash: ^5.3.0
+  gg_json_hash: ^5.3.1
 
 dev_dependencies:
   dna_ggsuite: ^3.0.0

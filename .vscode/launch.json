@@ -22,9 +22,9 @@
         "cp",
 
         "-n",
-        "aud_ab_space_widget",
+        "my_package",
         "-d",
-        "aud_ab_space_widget renders several tables of an AbSpace efficiently.",
+        "my_package does one thing well.",
         "--no-open-source",
         "--no-cli",
         "--flutter",
